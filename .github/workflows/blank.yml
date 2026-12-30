@@ -1,0 +1,1 @@
+unzip -o phone-agent.zip && rm phone-agent.zip && git add -A && git commit -m app && git push
